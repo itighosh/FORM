@@ -1,0 +1,108 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ form {
+     background-color: #ea9ecf;
+     padding: 36px;
+ }
+
+ .form-heading {
+     text-align: center;
+     text-transform: capitalize;
+     margin-bottom: 20px;
+ }
+
+
+ label {
+     font-size: 20px;
+     font-weight: 400;
+     text-transform: capitalize;
+
+ }
+
+ input[type="number"] {
+     margin-bottom: 20px;
+     padding: 10px 10px 10px 10px;
+ }
+
+ input[type="text"] {
+     margin-bottom: 20px;
+     padding: 10px 10px 10px 10px;
+ }
+
+ input[type="day"] {
+     margin-bottom: 20px;
+     padding: 10px;
+     width: 3%;
+
+ }
+
+ input[type="text-month"] {
+     margin-bottom: 20px;
+     padding: 10px;
+     width: 6%;
+ }
+
+ input[type="year"] {
+     margin-bottom: 20px;
+     padding: 10px;
+     width: 6%;
+
+ }
+
+ input[type="text-number"] {
+     margin-bottom: 20px;
+     padding: 10px;
+     width: 3%;
+
+ }
+
+ input[type="text-photo"] {
+     margin-bottom: 20px;
+     padding: 5px;
+     width: 9%;
+ }
+
+ input[type="date"] {
+     font-size: 20px;
+     text-transform: uppercase;
+     background-color: transparent;
+     border: 0;
+
+ }
+
+ input[type="email"] {
+     margin-bottom: 20px;
+     padding: 10px 10px 10px 10px;
+ }
+
+ input[type="radio"] {
+     margin-bottom: 20px;
+ }
+
+ input[type="checkbox"] {
+     margin-bottom: 20px;
+ }
+
+ select[type="qualification"] {
+     margin-bottom: 20px;
+     padding: 10px 10px 10px 10px;
+ }
+
+ input[type="address"] {
+     padding: 30px;
+     margin-bottom: 20px;
+ }
+
+ input[type="register"] {
+     text-align: center;
+     width: 6%;
+ }
+
+ .submit {
+     align-items: center;
+     text-align: center;
+ }
